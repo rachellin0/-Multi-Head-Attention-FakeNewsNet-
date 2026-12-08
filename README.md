@@ -5,7 +5,7 @@ A PyTorch replication and extension of hierarchical multi-head attention for fak
 <div align="center">
 
 <a href="NLP%201011%20Poster.pdf">
-  <img src="NLP_1011_Poster.png" alt="NLP 1011 research poster" width="900">
+  <img src="Poster2.png" alt="NLP 1011 research poster" width="900">
 </a>
 
 </div>
