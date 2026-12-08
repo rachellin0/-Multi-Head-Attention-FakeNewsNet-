@@ -4,9 +4,7 @@ A PyTorch replication and extension of hierarchical multi-head attention for fak
 
 <div align="center">
 
-<a href="Poster1.pdf">
-  <img src="Poster2.png" alt="poster" width="900">
-</a>
+<img src="Poster2.png" alt="Project poster" width="900">
 
 </div>
 
